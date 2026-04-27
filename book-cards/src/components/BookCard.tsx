@@ -1,3 +1,4 @@
+import './BookCard.css';
 import { useEffect, useState } from 'react';
 import type { BookCardProps } from '../types';
 
